@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#7c3aed">
+  <title>أنشطة التدريب الميداني | رياض الأطفال</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="hero">
+      <div class="hero__art" aria-hidden="true">
+        <span class="bubble bubble--1"></span>
+        <span class="bubble bubble--2"></span>
+        <span class="bubble bubble--3"></span>
+        <span class="hero__emoji">🌈</span>
+      </div>
+      <div class="hero__content">
+        <p class="eyebrow">جامعة القاهرة • كلية التربية للطفولة المبكرة</p>
+        <h1>أنشطة التدريب الميداني</h1>
+        <p class="subtitle">رحلة تعليمية تفاعلية لـ <strong>فاطمة محمد نصر محمد</strong></p>
+        <div class="hero__meta">
+          <span>الشعبة 12</span>
+          <span>قسم رياض أطفال عربي</span>
+          <span>الفرقة الثانية</span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="progress-card" aria-label="تقدم الاستعراض">
+        <div class="progress-card__text">
+          <span>تقدمك في الأنشطة</span>
+          <strong id="progressLabel">0 من 8</strong>
+        </div>
+        <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="8" aria-valuenow="0">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+      </section>
+
+      <section class="activities" id="activities" aria-label="قائمة الأنشطة"></section>
+
+      <section class="detail" id="detail" aria-live="polite">
+        <button class="detail__close" id="closeDetail" aria-label="إغلاق التفاصيل">×</button>
+        <div id="detailContent"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>إعداد الطالبة: فاطمة محمد نصر محمد</p>
+      <p>إشراف: د. شيماء عويس</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
